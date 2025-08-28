@@ -1,0 +1,2 @@
+welcome to my first file handling class on Python 
+ I'm glad to be part of this initiative
